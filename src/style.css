@@ -217,3 +217,4 @@ p, dd { text-wrap: pretty; }
 html.flat .chapter, html.flat #work { height: auto; scroll-margin-top: 80px !important; }
 .flat .copy { opacity: 1 !important; }
 .flat .stage { position: static; height: auto; min-height: 80vh; }
+@media (max-aspect-ratio: 1/1) { .end .stage { background: linear-gradient(transparent 38%, rgb(7 10 32 / .82) 60%, rgb(7 10 32 / .92)); } }
